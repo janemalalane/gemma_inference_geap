@@ -1,0 +1,20 @@
+[project]
+name = "gemma-inference-geap"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "inference-perf>=0.6.0",
+    "fastapi>=0.110.0",
+    "uvicorn>=0.28.0",
+    "google-cloud-aiplatform>=1.44.0",
+    "pydantic>=2.6.0",
+    "dotenv>=0.9.9",
+    "transformers>=5.0.0",
+]
+
+[tool.uv]
+override-dependencies = [
+    "transformers>=5.0.0",
+]
