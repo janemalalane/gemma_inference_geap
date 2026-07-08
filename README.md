@@ -67,7 +67,7 @@ uv run scripts/deploy_to_geap.py
 Upon successful deployment, the script will create a dedicated online endpoint and output the **Endpoint ID** and **Endpoint URL**.
 
 ### 6. Benchmark the Endpoint
-Before running the benchmarks, retrieve the **Endpoint ID** and **GCP Region** from the deployment output in Step 5, and update the `base_url` variable in `benchmarks/config.yaml`.
+Before running the benchmarks, retrieve the **Endpoint ID** and **GCP Region** from the deployment output in Step 5, update the `base_url` variable in `benchmarks/config.example.yaml` and change it to `benchmarks/config.yaml`.
 
 Once configured, launch the performance runner:
 ```bash
